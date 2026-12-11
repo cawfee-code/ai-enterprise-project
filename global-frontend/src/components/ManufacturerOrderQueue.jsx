@@ -3,7 +3,7 @@ import { AuthContext } from '../context/AuthContext';
 
 const COLUMNS = [
     { status: 'pending', label: 'Pending' },
-    { status: 'processing', label: 'Printed' }
+    { status: 'processing', label: 'In Production' }
 ];
 
 const ManufacturerOrderQueue = () => {
@@ -67,7 +67,7 @@ const ManufacturerOrderQueue = () => {
         <div className="p-6 bg-white rounded-2xl shadow-sm border border-sage-200 mb-8">
             <h2 className="text-xl font-bold text-olive-900 mb-2">Production Queue</h2>
             <p className="text-xs text-gray-500 mb-6">
-                Drag an order card to "Printed" once it's physically printed and ready for the next stage.
+                Drag an order card to "In Production" when manufacturing begins.
             </p>
 
             {error && <p className="text-sm text-red-600 mb-4">{error}</p>}
